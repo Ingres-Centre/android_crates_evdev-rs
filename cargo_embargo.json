@@ -1,0 +1,10 @@
+{
+  "run_cargo": false,
+  "min_sdk_version": "29",
+  "package": {
+    "evdev-rs": {
+      "host_supported": false,
+      "device_supported": true
+    }
+  }
+}
